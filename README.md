@@ -1,6 +1,6 @@
 ﻿# Humanoid Football-Kicking Robot
 
-AI for Robotics final project. A fixed-base humanoid that detects a ball and goal with a camera,
+AI for Robotics final project. A  humanoid that detects a ball and goal with a camera,
 computes leg joint angles with FK/IK, and kicks autonomously (ROS 2).
 
 ## Folders
