@@ -1,0 +1,15 @@
+﻿/vision/                          @p7-user @p8-user
+/kinematics/                      @p5-user
+/ros2_ws/src/kicker_behavior/     @p9-user
+/ros2_ws/src/kicker_hardware/     @p4-user
+/ros2_ws/src/kicker_vision/       @p7-user @p8-user
+/ros2_ws/src/kicker_kinematics/   @p5-user
+/ros2_ws/src/kicker_bringup/      @p10-user
+/ros2_ws/src/kicker_description/  @p10-user @p1-user
+/firmware/                        @p4-user @p3-user
+/electronics/                     @p3-user
+/cad/                             @p1-user @p2-user
+/matlab/                          @p6-user
+/simulation/                      @p11-user
+/dashboard/                       @p12-user
+/docs/report/                     @p6-user

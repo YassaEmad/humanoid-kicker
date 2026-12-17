@@ -1,0 +1,29 @@
+﻿# ROS 2
+build/
+install/
+log/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# MATLAB / Simulink
+*.asv
+*.autosave
+slprj/
+*.slxc
+# Firmware
+.pio/
+# Big files: keep them on Drive, link in README
+*.mp4
+*.mov
+*.avi
+*.bag
+*.db3

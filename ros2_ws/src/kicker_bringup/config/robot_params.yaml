@@ -1,0 +1,28 @@
+﻿# Shared robot parameters. EVERYONE reads from here. Do not hardcode numbers.
+# Units: metres and degrees. Values below are PLACEHOLDERS until P1/P2 measure the real robot.
+robot:
+  L1: 0.10            # thigh length (hip -> knee)
+  L2: 0.10            # shin length (knee -> ankle)
+  foot_length: 0.06
+  height_total: 0.35  # TODO: confirm the size rule with the instructor
+  width_total: 0.18
+
+camera:
+  height: 0.30        # TODO: P8 measures
+  tilt_deg: 20.0      # TODO: P8 measures
+  offset_x: 0.0
+  offset_y: 0.0
+
+ball:
+  diameter: 0.04      # TODO: agree with the other groups
+  color_hsv_low:  [20, 100, 100]
+  color_hsv_high: [35, 255, 255]
+
+joints:               # order matters: used by /joint_commands and /joint_states
+  names: [hip, knee, ankle, shoulder_l, shoulder_r]
+  limits_deg:
+    hip:        [-60, 90]
+    knee:       [0, 120]
+    ankle:      [-45, 45]
+    shoulder_l: [-90, 90]
+    shoulder_r: [-90, 90]
