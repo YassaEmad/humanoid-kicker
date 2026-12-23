@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test-set manual labeler (from scratch)</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="title">Test-set manual labeler <span class="pill">NO predictions shown</span></div>
+    <div id="fileinfo">Loading…</div>
+    <div id="toolbar">
+      <button id="btnUndo" title="Ctrl+Z">Undo</button>
+      <button id="btnRedo" title="Ctrl+Y">Redo</button>
+      <button id="btnDelete" title="Delete selected box (Del)">Delete box</button>
+      <span class="sep"></span>
+      <button id="btnZoomOut" title="Zoom out (-)">−</button>
+      <span id="zoomLabel">100%</span>
+      <button id="btnZoomIn" title="Zoom in (+)">+</button>
+      <button id="btnFit" title="Fit image (0)">Fit</button>
+      <span class="sep"></span>
+      <button id="btnPrev" title="Previous image (←)">← Prev</button>
+      <button id="btnNext" title="Next image (→)">Next →</button>
+      <span class="sep"></span>
+      <button id="btnDoneNext" class="primary" title="Mark image done and go to next unfinished (Enter)">✓ Done &amp; Next</button>
+      <button id="btnNotDone" title="Mark this image as not done">Mark not done</button>
+      <span id="saveStatus" class="save ok">saved</span>
+    </div>
+  </header>
+  <aside id="sidebar">
+    <div class="side-head">
+      <div>Progress</div>
+      <div id="progressText">0 / 162 done</div>
+      <div class="bar"><div id="progressBar"></div></div>
+      <div class="filters">
+        <button data-filter="all" class="active">All</button>
+        <button data-filter="todo">To do</button>
+        <button data-filter="inprog">Boxes saved</button>
+        <button data-filter="done">Done</button>
+      </div>
+    </div>
+    <div id="filelist"></div>
+    <div class="side-foot">
+      <b>Draw:</b> drag on empty image area<br>
+      <b>Select/move:</b> click a box, drag inside it<br>
+      <b>Resize:</b> drag a yellow handle on selected box<br>
+      <b>Delete:</b> select box, press Del / Backspace<br>
+      <b>Pan:</b> right-drag, middle-drag, or hold Space + drag<br>
+      <b>Zoom:</b> mouse wheel (zooms at cursor)<br>
+      <b>Undo/Redo:</b> Ctrl+Z / Ctrl+Y<br>
+      <b>Navigate:</b> ← / → (or A / D)<br>
+      <b>Done &amp; next:</b> Enter<br>
+      <div class="rule">One class: ball. Tight box around the visible ball only. Label if ≥~50% visible; skip tiny/ambiguous &lt;~15 px; one box per ball (separate boxes for touching balls); never label non-balls.</div>
+      <div class="rule">Labels save automatically to YOLO txt. Images and old labels are never modified.</div>
+    </div>
+  </aside>
+  <main id="stage">
+    <canvas id="canvas"></canvas>
+    <div id="loading">Loading image…</div>
+  </main>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
