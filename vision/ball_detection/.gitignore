@@ -1,0 +1,23 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datasets, images, and labels
+data/
+downloads/
+
+# Training runs, weights (except included models/ball_yolo26n.pt), logs, reports
+runs/
+logs/
+reports/
+*.pt
+!models/ball_yolo26n.pt
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
